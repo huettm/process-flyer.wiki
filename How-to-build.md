@@ -8,3 +8,4 @@ To build the process-flyer project you will need:
 There is no repository for the parallax3D jar so you have to install it yourself:
 mvn install:install-file '-Dfile=parallax-1.6.jar' '-DgroupId=org.parallax3d' '-DartifactId=parallax' '-Dversion=1.6' '-Dpackaging=jar'
 
+Start the project with: mvn gwt:run
