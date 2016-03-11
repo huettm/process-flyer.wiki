@@ -1,7 +1,7 @@
 To build the process-flyer project you will need:
 
 * Maven 3.0.5
-* Java 1.8
+* Java 1.7
 * GWT 2.8-beta1
 * Parallax3D 1.6 jar
 
